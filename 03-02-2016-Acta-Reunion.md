@@ -3,7 +3,7 @@
 #Lista de asistentes
 
 * Pamela Fernández 
-* ...
+* Darío González
 * ...
 
 #Acuerdos adoptados
