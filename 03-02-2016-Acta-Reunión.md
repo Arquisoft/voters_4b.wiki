@@ -4,7 +4,7 @@
 
 * Pamela Fernández 
 * Darío González
-* ...
+* Raúl 
 
 ##Acuerdos adoptados
 ...
