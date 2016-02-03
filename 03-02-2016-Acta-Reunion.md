@@ -1,10 +1,10 @@
 #03/02/2016 Acta reunión
 
-#Lista de asistentes
+##Lista de asistentes
 
 * Pamela Fernández 
 * Darío González
 * ...
 
-#Acuerdos adoptados
+##Acuerdos adoptados
 ...
