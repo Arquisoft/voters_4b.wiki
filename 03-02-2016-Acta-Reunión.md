@@ -4,7 +4,7 @@
 
 * Pamela Fernández 
 * Darío González
-* Raúl Rodriguez
+* Raúl Rodríguez
 
 ##Acuerdos adoptados
 Pruebas y familarializacion con Spring Boot
